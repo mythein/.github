@@ -6,7 +6,7 @@
 **Mythein Labs** builds reinforcement learning infrastructure and model serving for researchers and developers building superhuman learners. Bring a task, data, or simulator. We run the GPUs, rollouts, and grading, plus standard inference and decision inference through the Training Spine API.
 
 <a href="https://github.com/mythein/spine">
-  <img src="https://raw.githubusercontent.com/mythein/.github/main/profile/assets/spine-showcase.gif" width="100%" alt="The Spine full-screen terminal interface framed on a pastel art-gray backdrop: signing in with an API key, importing a Hugging Face dataset and scored Langfuse traces, listing tasks and training runs, watching a live training dashboard, and listing trained models.">
+  <img src="https://raw.githubusercontent.com/mythein/.github/main/profile/assets/spine-showcase.gif" width="100%" alt="The Spine 0.10.0 terminal interface framed on a pastel art-gray backdrop: signing in, managing projects and always-on experiences, and inspecting live status.">
 </a>
 
 ## Start here
