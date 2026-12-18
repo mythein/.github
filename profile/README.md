@@ -6,7 +6,7 @@
 **Mythein Labs** builds reinforcement learning infrastructure and model serving for researchers and developers building superhuman learners. Bring a task, data, or simulator. We run the GPUs, rollouts, and grading, plus standard inference and decision inference through the Training Spine API.
 
 <a href="https://github.com/mythein/spine">
-  <img src="https://raw.githubusercontent.com/mythein/.github/main/profile/assets/spine-showcase.gif" width="100%" alt="The Spine 0.10.0 terminal interface framed on a pastel art-gray backdrop: signing in, managing projects and always-on experiences, and inspecting live status.">
+  <img src="https://raw.githubusercontent.com/mythein/.github/main/profile/assets/spine-showcase.gif" width="100%" alt="The Spine 0.10.0 terminal interface framed on a limestone-grey backdrop: workspace overview with projects and live experiences, Hugging Face math formalization dataset import, live Braille training dashboard with learned takeaways, and live serving query.">
 </a>
 
 ## Start here
@@ -15,12 +15,12 @@
 | --- | --- |
 | [**Spine**](https://github.com/mythein/spine) | The `spine` command-line tool and zero-dependency Python SDK. |
 | [**Spine Cookbook**](https://cookbook.mythein.com) | Guides and examples: install, sign in, a first request, and serving a model. |
-| [**Console**](https://mythein.com/platform) | Your API keys, tasks, runs, models, usage, and billing. |
+| [**Console**](https://mythein.com/platform) | Your API keys, projects, always-on experiences, live serving, usage, and billing. |
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/mythein/spine/main/install.sh | sh
 spine auth login
-spine auth whoami
+spine auth status
 ```
 
 Training runs and serving are in early access and not open to all accounts yet. An account today gives you API keys, a prepaid balance, and the usage and billing views.
