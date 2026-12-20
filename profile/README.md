@@ -6,7 +6,7 @@
 **Mythein Labs** builds reinforcement learning infrastructure and model serving for researchers and developers building superhuman learners. Bring a task, data, or simulator. We run the GPUs, rollouts, and grading, plus standard inference and decision inference through the Training Spine API.
 
 <a href="https://github.com/mythein/spine">
-  <img src="https://raw.githubusercontent.com/mythein/.github/main/profile/assets/spine-showcase.gif" width="100%" alt="Spine 0.12.0 terminal interface: workspace overview, live dual-tone Braille learning curve crossing baseline on Lean 4 multi-step proof planning, sub-millisecond live serving decisions, and token usage.">
+  <img src="https://raw.githubusercontent.com/mythein/.github/main/profile/assets/spine-showcase.gif" width="100%" alt="Spine 0.13.0 terminal interface: workspace overview, live dual-tone Braille learning curve beating the current approach on Lean 4 multi-step proof planning, sub-millisecond live serving decisions, and token usage.">
 </a>
 
 ## Start here
