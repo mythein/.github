@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mythein/.github/main/profile/assets/banner-dark.png">
-  <img src="https://raw.githubusercontent.com/mythein/.github/main/profile/assets/banner-light.png" width="100%" alt="Mythein Labs: an API for building superhuman learners. Limestone-grey architectural banner with the Mythein wordmark and a halftone sunburst.">
-</picture>
+<img src="https://raw.githubusercontent.com/mythein/.github/main/profile/assets/banner.webp" width="100%" alt="Mythein: an API for building superhuman learners. The Mythein mark rises like a sun over terraces of patterned paper, in maroon, red and orange.">
 
 **Mythein Labs** builds reinforcement learning infrastructure and model serving for researchers and developers building superhuman learners. Bring a task, data, or simulator. We run the GPUs, rollouts, and grading, plus standard inference and decision inference through the Training Spine API.
 
