@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | [**Training Spine**](https://github.com/cerebellar-ai/spine) | End-to-end RL infrastructure: verifiable environments, asynchronous rollouts, baseline-gated checkpoints and low-latency policy serving, through one API, a CLI and a zero-dependency Python SDK. |
-| [**nanodistillation**](https://github.com/dtunai/nanodistillation) | A modular framework for on-policy distillation and self-distillation of language models across TRL, vLLM, SGLang and Tinker. |
+| [**nanodistillation**](https://github.com/cerebellar-ai/nanodistillation) | A modular framework for on-policy distillation and self-distillation of language models across TRL, vLLM, SGLang and Tinker. |
 | [**Spine Cookbook**](https://cookbook.cerebellar.si) | Guides and examples for the CLI, the Python SDK, the MCP server and policy serving. |
 | [**Console**](https://cerebellar.si/platform) | API keys, projects, experiences, live training runs, serving, usage and billing. |
 | [**Spine for Mac**](https://cerebellar.si/download) | Verifiable RL runs, live training curves and checkpoint serving on macOS. |
