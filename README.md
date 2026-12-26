@@ -1,5 +1,5 @@
 # .github
 
-The profile of the [Mythein](https://github.com/mythein) organization on GitHub:
+The profile of the [Cerebellar](https://github.com/cerebellar-ai) organization on GitHub:
 `profile/README.md` is what its page shows, with the banner in `profile/assets/`
-(a light and a dark sheet).
+(the PNG copies are for places that take no WebP).
