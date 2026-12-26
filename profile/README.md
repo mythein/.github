@@ -1,14 +1,14 @@
 <img src="https://raw.githubusercontent.com/cerebellar-ai/.github/main/profile/assets/banner.webp" width="100%" alt="Cerebellar: RL infrastructure for superhuman learners. A painted night sky in grey and light blue, and a line that climbs towards the light.">
 
-**Cerebellar Superintelligence** is a research lab building the reinforcement learning infrastructure, continual training methods and GPU kernels behind models that improve beyond static data.
+**Cerebellar Superintelligence** is a research lab building models that keep getting better, and the infrastructure that lets others build them too.
 
 | | |
 | --- | --- |
-| [**Training Spine**](https://github.com/cerebellar-ai/spine) | End-to-end RL infrastructure: verifiable environments, asynchronous rollouts, baseline-gated checkpoints and low-latency policy serving, through one API, a CLI and a zero-dependency Python SDK. |
-| [**nanodistillation**](https://github.com/cerebellar-ai/nanodistillation) | A modular framework for on-policy distillation and self-distillation of language models across TRL, vLLM, SGLang and Tinker. |
-| [**Spine Cookbook**](https://cookbook.cerebellar.si) | Guides and examples for the CLI, the Python SDK, the MCP server and policy serving. |
-| [**Console**](https://cerebellar.si/platform) | API keys, projects, experiences, live training runs, serving, usage and billing. |
-| [**Spine for Mac**](https://cerebellar.si/download) | Verifiable RL runs, live training curves and checkpoint serving on macOS. |
+| [**Training Spine**](https://github.com/cerebellar-ai/spine) | Train your own model on your own task, then put it to work. One API, a CLI and a Python SDK without dependencies. |
+| [**nanodistillation**](https://github.com/cerebellar-ai/nanodistillation) | A training framework for language models that learn from other models. |
+| [**Spine Cookbook**](https://cookbook.cerebellar.si) | Guides and examples for the CLI, the Python SDK and the MCP server. |
+| [**Console**](https://cerebellar.si/platform) | API keys, projects, experiences, usage and billing. |
+| [**Spine for Mac**](https://cerebellar.si/download) | Runs, live learning curves and your models, on the desktop. |
 
 <a href="https://github.com/cerebellar-ai/spine">
   <img src="https://raw.githubusercontent.com/cerebellar-ai/.github/main/profile/assets/spine-showcase.gif" width="100%" alt="Spine's terminal interface: the workspace, a learning curve that rises above the baseline on Lean 4 multi-step proof planning, live policy decisions, and token usage.">
