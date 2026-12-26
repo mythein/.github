@@ -1,9 +1,9 @@
-<img src="https://raw.githubusercontent.com/cerebellar-ai/.github/main/profile/assets/banner.webp" width="100%" alt="Cerebellar: an API for building superhuman learners. Three rays of a rising sun, the Cerebellar mark, in maroon on yellow.">
+<img src="https://raw.githubusercontent.com/cerebellar-ai/.github/main/profile/assets/banner.webp" width="100%" alt="Cerebellar: an API for building superhuman learners. Three rays of a rising sun, the Cerebellar mark, in black on light blue.">
 
 **Cerebellar Superintelligence** builds reinforcement learning infrastructure and model serving for researchers and developers building superhuman learners. Bring a task, data, or simulator. We run the GPUs, rollouts, and grading, plus standard inference and decision inference through the Training Spine API.
 
 <a href="https://github.com/cerebellar-ai/spine">
-  <img src="https://raw.githubusercontent.com/cerebellar-ai/.github/main/profile/assets/spine-showcase.gif" width="100%" alt="Spine 0.13.0 terminal interface: workspace overview, live dual-tone Braille learning curve beating the current approach on Lean 4 multi-step proof planning, sub-millisecond live serving decisions, and token usage.">
+  <img src="https://raw.githubusercontent.com/cerebellar-ai/.github/main/profile/assets/spine-showcase.gif" width="100%" alt="Spine 0.14.1 terminal interface: workspace overview, live dual-tone Braille learning curve beating the current approach on Lean 4 multi-step proof planning, sub-millisecond live serving decisions, and token usage.">
 </a>
 
 ## Start here
